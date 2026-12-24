@@ -26,3 +26,10 @@ decoding = decode(encoding)
 
 print(encoding)
 print(decoding)
+
+tokens = encode(text)
+
+with open('token.txt', 'w') as f:
+    f.write(str(tokens))
+
+print(f"Saved {len(tokens)} tokens to tokens.txt") 
